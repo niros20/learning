@@ -95,7 +95,7 @@
 - [x] סיבוכיות ו-Big O: למה זה העיקרון החשוב ביותר → `reports/2026-12-14-cs-big-o-complexity.md`
 - [x] רקורסיה ואינדוקציה → `reports/2026-12-16-cs-recursion-induction.md`
 - [x] מבני נתונים בסיסיים: מערכים, רשימות, מחסניות, תורים → `reports/2026-12-21-cs-basic-data-structures.md`
-- [ ] טבלאות גיבוב (Hash Tables): איך HashMap של Java עובד באמת
+- [x] טבלאות גיבוב (Hash Tables): איך HashMap של Java עובד באמת → `reports/2026-12-23-cs-hash-tables.md`
 - [ ] עצים וערימות
 - [ ] גרפים: BFS, DFS ומסלול קצר ביותר
 - [ ] מיון, חיפוש ותכנון דינמי
