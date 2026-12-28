@@ -96,7 +96,7 @@
 - [x] רקורסיה ואינדוקציה → `reports/2026-12-16-cs-recursion-induction.md`
 - [x] מבני נתונים בסיסיים: מערכים, רשימות, מחסניות, תורים → `reports/2026-12-21-cs-basic-data-structures.md`
 - [x] טבלאות גיבוב (Hash Tables): איך HashMap של Java עובד באמת → `reports/2026-12-23-cs-hash-tables.md`
-- [ ] עצים וערימות
+- [x] עצים וערימות → `reports/2026-12-28-cs-trees-heaps.md`
 - [ ] גרפים: BFS, DFS ומסלול קצר ביותר
 - [ ] מיון, חיפוש ותכנון דינמי
 - [ ] P מול NP: מה לא ניתן לחשב ביעילות
