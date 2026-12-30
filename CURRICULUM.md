@@ -97,7 +97,7 @@
 - [x] מבני נתונים בסיסיים: מערכים, רשימות, מחסניות, תורים → `reports/2026-12-21-cs-basic-data-structures.md`
 - [x] טבלאות גיבוב (Hash Tables): איך HashMap של Java עובד באמת → `reports/2026-12-23-cs-hash-tables.md`
 - [x] עצים וערימות → `reports/2026-12-28-cs-trees-heaps.md`
-- [ ] גרפים: BFS, DFS ומסלול קצר ביותר
+- [x] גרפים: BFS, DFS ומסלול קצר ביותר → `reports/2026-12-30-cs-graphs-bfs-dfs-shortest-paths.md`
 - [ ] מיון, חיפוש ותכנון דינמי
 - [ ] P מול NP: מה לא ניתן לחשב ביעילות
 
