@@ -22,7 +22,7 @@
 - [x] היוריסטיקות והטיות: זמינות, עיגון, ייצוגיות → `reports/2026-12-24-psychology-heuristics-biases.md`
 - [x] הטיית אישור, חשיבה מונעת וחיסון נגד שכנוע עצמי → `reports/2026-12-27-psychology-confirmation-bias-motivated-reasoning.md`
 - [x] זיכרון: למה הוא משחזר ולא מקליט (לופטוס, עדי ראייה) → `reports/2026-12-29-psychology-reconstructive-memory.md`
-- [ ] קשב, תפיסה ועיוורון לשינוי
+- [x] קשב, תפיסה ועיוורון לשינוי → `reports/2026-12-31-psychology-attention-change-blindness.md`
 - [ ] רציונליות: הגישה ההיוריסטית של גיגרנצר מול כהנמן
 
 ### מודול 1.3: רגשות
