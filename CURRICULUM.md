@@ -165,7 +165,7 @@
 - [x] העברת חום: הולכה, הסעה וקרינה → `reports/2026-12-11-cooking-heat-transfer.md`
 - [x] חלבונים בחום: דנטורציה ומידת עשייה מדויקת → `reports/2026-12-18-cooking-protein-denaturation.md`
 - [x] סו-ויד, צלייה הפוכה וטמפרטורה פנימית → `reports/2026-12-25-cooking-sous-vide-reverse-sear.md`
-- [ ] טיגון עמוק ושימוש בשמן
+- [x] טיגון עמוק ושימוש בשמן → `reports/2027-01-01-cooking-deep-frying-oil.md`
 
 ### מודול 3.2: תגובות השחמה
 - [ ] תגובת מייאר: כימיה ושליטה
