@@ -208,7 +208,7 @@
 - [x] איכות אור: קשה מול רך, כיוון וצבע → `reports/2026-12-12-photography-light-quality.md`
 - [x] אור טבעי: שעת הזהב, השעה הכחולה, צל פתוח → `reports/2026-12-19-photography-natural-light.md`
 - [x] מבזק ותאורה מלאכותית → `reports/2026-12-26-photography-flash-artificial-light.md`
-- [ ] תאורת פורטרט: רמברנדט, פרפר, לולאה
+- [x] תאורת פורטרט: רמברנדט, פרפר, לולאה → `reports/2027-01-02-photography-portrait-lighting-patterns.md`
 
 ### מודול 4.2: חשיפה מתקדמת
 - [ ] טווח דינמי, היסטוגרמה וחשיפה לימין
